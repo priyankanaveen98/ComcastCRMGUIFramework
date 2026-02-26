@@ -20,6 +20,10 @@ public class HomePage {
 	@FindBy(linkText="Contacts")
 	private WebElement contactLink;
 	
+	@FindBy(linkText="Products")
+	private WebElement productLink;
+	
+	
 	@FindBy(xpath="//img[@src='themes/softed/images/user.PNG']")
 	private WebElement adminImg;
 	
